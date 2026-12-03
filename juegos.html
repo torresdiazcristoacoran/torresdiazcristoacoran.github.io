@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mis juegos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@400;500&family=Pixelify+Sans:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="stars" aria-hidden="true"></canvas>
+<header class="hud">
+  <a class="logo" href="index.html">Cristo<span>.</span>dev</a>
+  <nav aria-label="Principal"><a href="index.html" data-n="01">Inicio</a><a href="juegos.html" data-n="02" aria-current="page">Juegos</a><a href="laboratorio.html" data-n="03">Laboratorio</a><a href="devlog.html" data-n="04">Devlog</a><a href="sobre-mi.html" data-n="05">Sobre mí</a><a href="contacto.html" data-n="06">Contacto</a></nav>
+  <button class="sfx" id="sfx-toggle" type="button" aria-pressed="true">♪ SFX ON</button>
+</header>
+<main>
+<section class="page-head">
+  <span class="eyebrow">Selecciona partida</span>
+  <h1>Mis juegos</h1>
+  <p class="lead">Cada juego es de un género distinto. Lo que tienen en común es el pixel art y que en todos he probado algo que no había hecho antes.</p>
+</section>
+
+<section class="cartridges" aria-label="Juegos">
+  <a class="card glow cart cielo" href="cielo-roto.html">
+    <div class="label">CIELO ROTO</div>
+    <img src="media/cielo/colonos.gif" alt="Colonos de Cielo Roto caminando sobre el suelo del juego" loading="lazy" style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px;image-rendering:pixelated;display:block">
+    <div><span class="status">En desarrollo</span></div>
+    <h3>Cielo Roto</h3>
+    <p>Estrategia y gestión de colonias, con construcción y defensa. Vista cenital. Unity + Pixelorama.</p>
+  </a>
+  <a class="card glow cart naves" href="chaosbound.html">
+    <div class="label">CHAOSBOUND</div>
+    <img src="media/juegos/chaosbound.gif" alt="Chaosbound: combate en vista cenital con golpes, sangre y destrucción" loading="lazy" style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px;display:block">
+    <div><span class="status proto">Jugable</span></div>
+    <h3>Chaosbound</h3>
+    <p>Acción y peleas por oleadas en vista cenital: golpes, agarres, vuelo y físicas en cadena. Godot.</p>
+  </a>
+  <div class="card cart locked" aria-label="Próximamente">
+    <div class="label">? ? ?</div>
+    <h3>Próximamente</h3>
+    <p>Más juegos en camino.</p>
+  </div>
+</section>
+
+<section class="panel">
+  <span class="eyebrow">Laboratorio</span>
+  <h2>Prototipos y experimentos</h2>
+  <p>Proyectos para probar algo concreto o para aprender. Funcionan, pero no son juegos terminados.</p>
+  <div class="cartridges">
+    <a class="card glow cart lab" href="fractured-loop.html">
+      <img src="media/lab/fractured_loop.gif" alt="Fractured Loop: el jefe cae y suelta una lluvia de monedas" loading="lazy" style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px;image-rendering:pixelated;display:block">
+      <div><span class="status lab">Primer juego</span></div>
+      <h3>Fractured Loop</h3>
+      <p>Roguelite auto-battler con vista lateral, inspirado en Loop Hero. Godot.</p>
+    </a>
+    <a class="card glow cart lab" href="cajero-futurista.html">
+      <img src="media/lab/cajero_futurista.gif" alt="Cajero futurista: productos llegando por la cinta y luces animadas" loading="lazy" style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px;image-rendering:pixelated;display:block">
+      <div><span class="status lab">Escena animada</span></div>
+      <h3>Cajero futurista</h3>
+      <p>Pixel art que se siente vivo: luces por capas y una cinta que nunca para. Godot.</p>
+    </a>
+    <a class="card glow cart lab" href="naves-turnos.html">
+      <img src="media/lab/naves_turnos.gif" alt="Escuadra de naves: órdenes de movimiento y combate entre naves" loading="lazy" style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px;image-rendering:pixelated;display:block">
+      <div><span class="status lab">Prototipo</span></div>
+      <h3>Escuadra de naves</h3>
+      <p>Estrategia en tiempo real: formaciones y posicionamiento de una escuadra. Godot.</p>
+    </a>
+    <a class="card glow cart lab" href="simulador.html">
+      <img src="media/lab/simulador.gif" alt="Simulador de nave: combate desde la cabina" loading="lazy" style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px;display:block">
+      <div><span class="status lab">Prototipo</span></div>
+      <h3>Simulador de nave en primera persona</h3>
+      <p>Pilotar y disparar desde la cabina, mezclando física real y control arcade. Godot.</p>
+    </a>
+  </div>
+  <a class="btn alt" href="laboratorio.html" style="margin-top:16px">Ver el laboratorio</a>
+</section>
+</main>
+<footer>
+  <nav class="foot-links" aria-label="Contacto">
+    <a href="mailto:cristo27603@gmail.com">Email</a>
+    <a href="https://kakorallao.itch.io/" target="_blank" rel="noopener">itch.io</a>
+    <a href="https://github.com/torresdiazcristoacoran" target="_blank" rel="noopener">GitHub</a>
+    <a href="media/cv/CV_Cristo_Torres_Diaz.pdf" target="_blank" rel="noopener">CV (PDF)</a>
+  </nav>
+  <span>Hecho en pixel art · Tenerife → Madrid · © 2026 Cristo Acorán Torres Díaz</span>
+</footer>
+<script src="stars.js"></script>
+<script src="ui.js"></script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simulador de nave</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@400;500&family=Pixelify+Sans:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="stars" aria-hidden="true"></canvas>
+<header class="hud">
+  <a class="logo" href="index.html">Cristo<span>.</span>dev</a>
+  <nav aria-label="Principal"><a href="index.html" data-n="01">Inicio</a><a href="juegos.html" data-n="02" aria-current="page">Juegos</a><a href="laboratorio.html" data-n="03">Laboratorio</a><a href="devlog.html" data-n="04">Devlog</a><a href="sobre-mi.html" data-n="05">Sobre mí</a><a href="contacto.html" data-n="06">Contacto</a></nav>
+  <button class="sfx" id="sfx-toggle" type="button" aria-pressed="true">♪ SFX ON</button>
+</header>
+<main>
+<section class="page-head">
+  <a href="laboratorio.html" class="back">← Volver al laboratorio</a>
+  <span class="eyebrow">Laboratorio · prototipo</span>
+  <h1>Simulador de nave en primera persona</h1>
+  <p class="lead">Una prueba de concepto: ¿se puede pilotar una nave y disparar a la vez desde la cabina, con una sola mano?</p>
+  <dl class="facts">
+    <div><dt>Estado</dt><dd>Prototipo</dd></div>
+    <div><dt>Motor</dt><dd>Godot</dd></div>
+    <div><dt>Arte</dt><dd>3D</dd></div>
+    <div><dt>Control</dt><dd>Ratón + W, S y espacio</dd></div>
+  </dl>
+</section>
+
+<section class="shots" aria-label="Vídeo del gameplay">
+  <video src="media/lab/simulador_gameplay.mp4" autoplay muted loop playsinline controls style="width:100%;border-radius:12px;display:block"></video>
+</section>
+
+<section class="grid-2">
+  <div class="panel">
+    <h2>Qué quería probar</h2>
+    <ul class="list-px">
+      <li>Pilotar una nave y disparar a la vez con una sola mano. Me inspiré en un juego de conducción que hace eso con un coche y en la novela Escuadrón, que estaba leyendo.</li>
+      <li>Que la cabina sea a la vez el escenario y la interfaz.</li>
+    </ul>
+    <h3>El problema principal: la gravedad</h3>
+    <p>Con gravedad realista era casi imposible manejar la nave con una mano. La solución fue mezclar física real con control arcade: la nave no gira 180° de golpe ni da vueltas en vertical, que mareaba, y se vuela cerca de la superficie de un planeta, no en el espacio abierto.</p>
+    <h3>Una mano no bastaba</h3>
+    <p>Aun así, pilotar solo con el ratón era demasiado difícil, así que añadí tres teclas para la maniobrabilidad: W sube la potencia de los motores, S la baja y la barra espaciadora reduce un poco la velocidad. Como estás en el espacio, la velocidad se acumula: si no frenas, sigues acelerando.</p>
+  </div>
+  <div class="panel">
+    <h2>En qué quedó</h2>
+    <p>La jugabilidad funciona. Se quedó en fase de prototipo, sin sonido ni música.</p>
+    <h3>Qué aprendí</h3>
+    <ul class="list-px">
+      <li>Mi primer contacto con el 3D por mi cuenta: modelos y escena.</li>
+      <li>A usar partículas en Godot para disparos y explosiones.</li>
+      <li>Que un juego en 3D lleva mucho más trabajo del que esperaba, aunque el alcance sea pequeño.</li>
+      <li>A probar los controles pronto: la idea de una sola mano sonaba bien, pero al jugarla hubo que añadir teclas.</li>
+      <li>Me apoyé bastante en la IA para el código. Lo entendía en un 90 %, pero ahora quiero escribirlo yo y usar la IA solo para aprender y revisar.</li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer>
+  <nav class="foot-links" aria-label="Contacto">
+    <a href="mailto:cristo27603@gmail.com">Email</a>
+    <a href="https://kakorallao.itch.io/" target="_blank" rel="noopener">itch.io</a>
+    <a href="https://github.com/torresdiazcristoacoran" target="_blank" rel="noopener">GitHub</a>
+    <a href="media/cv/CV_Cristo_Torres_Diaz.pdf" target="_blank" rel="noopener">CV (PDF)</a>
+  </nav>
+  <span>Hecho en pixel art · Tenerife → Madrid · © 2026 Cristo Acorán Torres Díaz</span>
+</footer>
+<script src="stars.js"></script>
+<script src="ui.js"></script>
+</body>
+</html>

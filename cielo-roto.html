@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cielo Roto</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@400;500&family=Pixelify+Sans:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="stars" aria-hidden="true"></canvas>
+<header class="hud">
+  <a class="logo" href="index.html">Cristo<span>.</span>dev</a>
+  <nav aria-label="Principal"><a href="index.html" data-n="01">Inicio</a><a href="juegos.html" data-n="02" aria-current="page">Juegos</a><a href="laboratorio.html" data-n="03">Laboratorio</a><a href="devlog.html" data-n="04">Devlog</a><a href="sobre-mi.html" data-n="05">Sobre mí</a><a href="contacto.html" data-n="06">Contacto</a></nav>
+  <button class="sfx" id="sfx-toggle" type="button" aria-pressed="true">♪ SFX ON</button>
+</header>
+<main>
+<section class="page-head">
+  <a href="juegos.html" class="back">← Volver a juegos</a>
+  <span class="eyebrow">Estrategia · gestión de colonias · construcción y defensa</span>
+  <h1>Cielo Roto</h1>
+  <p class="lead">Un planeta protegido por un Escudo que se está rompiendo. Lo único que tienes para sobrevivir son los fragmentos que caen del cielo y la gente que consigas rescatar.</p>
+  <dl class="facts">
+    <div><dt>Estado</dt><dd>En desarrollo</dd></div>
+    <div><dt>Motor</dt><dd>Unity</dd></div>
+    <div><dt>Arte</dt><dd>Pixel art · Pixelorama</dd></div>
+    <div><dt>Vista</dt><dd>Cenital</dd></div>
+    <div><dt>Contexto</dt><dd>Proyecto final del máster</dd></div>
+  </dl>
+</section>
+
+<section class="shots" aria-label="Capturas">
+  <figure style="margin:0"><img src="media/cielo/colonos.gif" alt="El trabajador y el soldado caminando y quietos sobre el suelo del juego" style="width:100%;aspect-ratio:6/5;object-fit:cover;border-radius:12px;image-rendering:pixelated;display:block"><figcaption class="muted" style="font-size:14px;margin-top:6px">Colonos: quieto y caminando</figcaption></figure>
+  <figure style="margin:0"><img src="media/cielo/colonos_sprites.png" alt="Sprites finales del trabajador y del soldado de frente, de espaldas y de lado" style="width:100%;aspect-ratio:6/5;object-fit:contain;border-radius:12px;image-rendering:pixelated;display:block;background:rgba(255,255,255,0.04)"><figcaption class="muted" style="font-size:14px;margin-top:6px">Trabajador y soldado: sprites finales</figcaption></figure>
+  <figure style="margin:0"><img src="media/cielo/suelo_colonos.png" alt="Tiles de suelo con el trabajador y el soldado encima" style="width:100%;aspect-ratio:6/5;object-fit:cover;border-radius:12px;image-rendering:pixelated;display:block"><figcaption class="muted" style="font-size:14px;margin-top:6px">Suelo del escenario con los colonos</figcaption></figure>
+</section>
+
+<section class="grid-2">
+  <div class="panel">
+    <h2>Cómo se juega</h2>
+    <ul class="list-px">
+      <li>Construyes y mejoras edificios y defensas: murallas, torretas y naves que patrullan solas.</li>
+      <li>Hay dos recursos: los fragmentos del Escudo que caen del cielo, que te obligan a salir de la colonia, y el dinero que generan las casas, que te obliga a tener población.</li>
+      <li>Rescatas supervivientes perdidos para tener gente con la que construir y defender.</li>
+      <li>Los aliens entran en grupos por las grietas del Escudo, que se rompe cada vez más.</li>
+      <li>No hay victoria: aguantas, consigues puntuación y logros, y vas descubriendo la historia.</li>
+    </ul>
+  </div>
+  <div class="panel">
+    <h2>De dónde sale</h2>
+    <p><strong>Escuadrón</strong>, de Brandon Sanderson: un pueblo que sobrevive bajo un cielo hostil y la sensación de que hay un misterio detrás.</p>
+    <p><strong>They Are Billions</strong>: hordas que llegan sin parar, redes eléctricas que amplían dónde puedes construir y la tensión de que un fallo tumbe toda una zona.</p>
+    <h3>Qué estoy aprendiendo</h3>
+    <p class="muted">Diseño de sistemas de recursos, documento de diseño (GDD) completo y pasar de Godot a Unity.</p>
+  </div>
+</section>
+
+<section class="panel">
+  <span class="eyebrow">Cómo va · diciembre de 2026</span>
+  <h2>Últimos avances</h2>
+  <ul class="list-px">
+    <li><strong>Personaje principal terminado:</strong> el colono trabajador y el soldado, en tres direcciones, con animaciones de quieto, caminar y disparar.</li>
+    <li><strong>Proceso de diseño completo:</strong> bocetos en papel, tres rondas de siluetas a 16×16 y pruebas de color hasta llegar al mono azul, que destaca sobre el suelo y separa a los humanos de los aliens.</li>
+    <li><strong>Escenario:</strong> tiles de suelo terminados (tierra seca con piedras y hierba muerta, de poco contraste para que los colonos resalten). Ahora: rocas en vista 3/4 que hacen de montaña.</li>
+    <li><strong>Documento de diseño (GDD):</strong> versión 0.4, con el bloque del personaje cerrado.</li>
+    <li><strong>Lo siguiente:</strong> concept art de los colonos, los aliens y los edificios (casa, torreta y muralla).</li>
+  </ul>
+</section>
+
+<section class="panel">
+  <h2>Últimas entradas del devlog</h2>
+  <p>Aquí cuento cómo avanza el juego semana a semana.</p>
+  <a class="btn alt" href="devlog.html">Leer el devlog</a>
+</section>
+</main>
+<footer>
+  <nav class="foot-links" aria-label="Contacto">
+    <a href="mailto:cristo27603@gmail.com">Email</a>
+    <a href="https://kakorallao.itch.io/" target="_blank" rel="noopener">itch.io</a>
+    <a href="https://github.com/torresdiazcristoacoran" target="_blank" rel="noopener">GitHub</a>
+    <a href="media/cv/CV_Cristo_Torres_Diaz.pdf" target="_blank" rel="noopener">CV (PDF)</a>
+  </nav>
+  <span>Hecho en pixel art · Tenerife → Madrid · © 2026 Cristo Acorán Torres Díaz</span>
+</footer>
+<script src="stars.js"></script>
+<script src="ui.js"></script>
+</body>
+</html>

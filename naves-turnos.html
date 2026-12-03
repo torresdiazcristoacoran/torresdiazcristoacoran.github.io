@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Escuadra de naves</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@400;500&family=Pixelify+Sans:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="stars" aria-hidden="true"></canvas>
+<header class="hud">
+  <a class="logo" href="index.html">Cristo<span>.</span>dev</a>
+  <nav aria-label="Principal"><a href="index.html" data-n="01">Inicio</a><a href="juegos.html" data-n="02" aria-current="page">Juegos</a><a href="laboratorio.html" data-n="03">Laboratorio</a><a href="devlog.html" data-n="04">Devlog</a><a href="sobre-mi.html" data-n="05">Sobre mí</a><a href="contacto.html" data-n="06">Contacto</a></nav>
+  <button class="sfx" id="sfx-toggle" type="button" aria-pressed="true">♪ SFX ON</button>
+</header>
+<main>
+<section class="page-head">
+  <a href="laboratorio.html" class="back">← Volver al laboratorio</a>
+  <span class="eyebrow">Laboratorio · prototipo</span>
+  <h1>Escuadra de naves</h1>
+  <p class="lead">Un juego de estrategia en tiempo real y vista cenital: diriges una escuadra de naves, la colocas en formación y decides dónde se posiciona cada una para ganar el combate. Lo dejé como prueba de una idea, y la idea funcionaba.</p>
+  <dl class="facts">
+    <div><dt>Estado</dt><dd>Prototipo</dd></div>
+    <div><dt>Motor</dt><dd>Godot</dd></div>
+    <div><dt>Género</dt><dd>Estrategia en tiempo real</dd></div>
+    <div><dt>Arte</dt><dd>Pixel art propio</dd></div>
+  </dl>
+</section>
+
+<section class="shots" aria-label="Vídeo del gameplay">
+  <video src="media/lab/naves_turnos_gameplay.mp4" autoplay muted loop playsinline controls style="width:100%;border-radius:12px;display:block"></video>
+</section>
+
+<section class="grid-2">
+  <div class="panel">
+    <h2>La idea</h2>
+    <p>Controlas una escuadra de naves en tiempo real: eliges su formación antes del combate y, durante la pelea, mandas a cada nave a una posición. Ganar depende de colocarte bien, no de reflejos.</p>
+    <p>La idea empezó como un juego por turnos simultáneos, inspirado en Frozen Synapse, pero al probarlo lo cambié a tiempo real centrado en el posicionamiento y las formaciones.</p>
+    <p>Fuera del combate eres un cazarrecompensas espacial: aceptas contratos, cobras y mejoras tus naves en tu base. Si pierdes la escuadra, lo pierdes todo.</p>
+  </div>
+  <div class="panel">
+    <h2>Lo que salió bien</h2>
+    <ul class="list-px">
+      <li>Combate en tiempo real con órdenes de movimiento por nave y pantalla de formación antes de cada misión.</li>
+      <li>Una base que se recorre por salas: hangar, taller, mecánico, traficante y misiones de distinta dificultad.</li>
+      <li>Taller para equipar armas en los huecos de cada nave y reparar la armadura.</li>
+      <li>Las naves en pixel art: aprendí mucho dibujándolas.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="panel">
+  <h2>Los errores y qué aprendí</h2>
+  <ul class="list-px">
+    <li><strong>No definí bien la jugabilidad al principio.</strong> Empecé construyendo un juego por turnos y, al final, no era lo que quería: tuve que rehacerlo a tiempo real. Ahora apunto desde el primer día qué quiero conseguir y pruebo la idea con un prototipo antes de construir encima.</li>
+    <li><strong>Alcance demasiado grande para un mes.</strong> Combate, formaciones, base, tienda, mejoras y misiones a la vez. Se quedó sin menús ni pulido.</li>
+    <li><strong>Demasiada IA y algo de código espagueti.</strong> El mismo aprendizaje que en otros proyectos: ahora escribo yo el código y uso la IA para aprender y revisar.</li>
+    <li><strong>Lo que me llevo:</strong> mucho pixel art, cómo dar órdenes a varias unidades a la vez y organizar formaciones y la confirmación de que la idea funcionaba.</li>
+  </ul>
+</section>
+</main>
+<footer>
+  <nav class="foot-links" aria-label="Contacto">
+    <a href="mailto:cristo27603@gmail.com">Email</a>
+    <a href="https://kakorallao.itch.io/" target="_blank" rel="noopener">itch.io</a>
+    <a href="https://github.com/torresdiazcristoacoran" target="_blank" rel="noopener">GitHub</a>
+    <a href="media/cv/CV_Cristo_Torres_Diaz.pdf" target="_blank" rel="noopener">CV (PDF)</a>
+  </nav>
+  <span>Hecho en pixel art · Tenerife → Madrid · © 2026 Cristo Acorán Torres Díaz</span>
+</footer>
+<script src="stars.js"></script>
+<script src="ui.js"></script>
+</body>
+</html>

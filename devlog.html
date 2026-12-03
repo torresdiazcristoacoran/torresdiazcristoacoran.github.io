@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Devlog</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@400;500&family=Pixelify+Sans:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="stars" aria-hidden="true"></canvas>
+<header class="hud">
+  <a class="logo" href="index.html">Cristo<span>.</span>dev</a>
+  <nav aria-label="Principal"><a href="index.html" data-n="01">Inicio</a><a href="juegos.html" data-n="02">Juegos</a><a href="laboratorio.html" data-n="03">Laboratorio</a><a href="devlog.html" data-n="04" aria-current="page">Devlog</a><a href="sobre-mi.html" data-n="05">Sobre mí</a><a href="contacto.html" data-n="06">Contacto</a></nav>
+  <button class="sfx" id="sfx-toggle" type="button" aria-pressed="true">♪ SFX ON</button>
+</header>
+<main>
+<section class="page-head">
+  <span class="eyebrow">Diario de desarrollo</span>
+  <h1>Devlog</h1>
+  <p class="lead">Cómo van mis juegos, con lo que funciona y lo que no. Ahora mismo casi todo es Cielo Roto.</p>
+</section>
+
+<section class="log">
+  <article class="entry panel glow">
+    <time datetime="2026-11">Nov 2026</time>
+    <div>
+      <h3>Lo que me enseñó They Are Billions</h3>
+      <p>Después de jugarlo mucho, me llevo varias ideas a Cielo Roto: mapa por casillas, empezar con muy pocas estructuras y postes eléctricos que amplían dónde puedes construir. Si cae un poste, toda su zona deja de funcionar.</p>
+      <ul class="tags"><li class="tag">Cielo Roto</li><li class="tag">Diseño</li></ul>
+    </div>
+  </article>
+  <article class="entry panel glow">
+    <time datetime="2026-11">Nov 2026</time>
+    <div>
+      <h3>Bajo la Muralla pasa a llamarse Cielo Roto</h3>
+      <p>Lo que protege el planeta ahora se llama el Escudo, y el nombre nuevo cuenta mejor de qué va el juego: un cielo que se rompe y te cae encima, literalmente, en forma de recursos.</p>
+      <ul class="tags"><li class="tag">Cielo Roto</li><li class="tag">Narrativa</li></ul>
+    </div>
+  </article>
+  <article class="entry panel glow">
+    <time datetime="2026-11">Nov 2026</time>
+    <div>
+      <h3>Empieza el arte</h3>
+      <p>Primeros pasos en Pixelorama. El suelo va en un marrón apagado: un planeta donde antes hubo vida.</p>
+      <img src="media/cielo/suelo_colonos.png" alt="Suelo de Cielo Roto con los colonos" loading="lazy" style="width:100%;border-radius:8px;image-rendering:pixelated;display:block;margin:8px 0">
+      <ul class="tags"><li class="tag">Cielo Roto</li><li class="tag">Pixel art</li></ul>
+    </div>
+  </article>
+</section>
+</main>
+<footer>
+  <nav class="foot-links" aria-label="Contacto">
+    <a href="mailto:cristo27603@gmail.com">Email</a>
+    <a href="https://kakorallao.itch.io/" target="_blank" rel="noopener">itch.io</a>
+    <a href="https://github.com/torresdiazcristoacoran" target="_blank" rel="noopener">GitHub</a>
+    <a href="media/cv/CV_Cristo_Torres_Diaz.pdf" target="_blank" rel="noopener">CV (PDF)</a>
+  </nav>
+  <span>Hecho en pixel art · Tenerife → Madrid · © 2026 Cristo Acorán Torres Díaz</span>
+</footer>
+<script src="stars.js"></script>
+<script src="ui.js"></script>
+</body>
+</html>

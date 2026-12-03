@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chaosbound</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@400;500&family=Pixelify+Sans:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="stars" aria-hidden="true"></canvas>
+<header class="hud">
+  <a class="logo" href="index.html">Cristo<span>.</span>dev</a>
+  <nav aria-label="Principal"><a href="index.html" data-n="01">Inicio</a><a href="juegos.html" data-n="02" >Juegos</a><a href="laboratorio.html" data-n="03">Laboratorio</a><a href="devlog.html" data-n="04">Devlog</a><a href="sobre-mi.html" data-n="05">Sobre mí</a><a href="contacto.html" data-n="06">Contacto</a></nav>
+  <button class="sfx" id="sfx-toggle" type="button" aria-pressed="true">♪ SFX ON</button>
+</header>
+<main>
+<section class="page-head">
+  <a href="juegos.html" class="back">← Volver a juegos</a>
+  <span class="eyebrow">Acción · peleas por oleadas · vista cenital</span>
+  <h1>Chaosbound</h1>
+  <p class="lead">Un juego de peleas frenético en el que todo tiene respuesta física: golpeas, agarras, lanzas, vuelas detrás del enemigo y lo estampas contra lo que pilles. Pocos elementos, buenas físicas y cinco minutos de caos muy divertidos.</p>
+  <dl class="facts">
+    <div><dt>Estado</dt><dd>Jugable</dd></div>
+    <div><dt>Motor</dt><dd>Godot</dd></div>
+    <div><dt>Lenguaje</dt><dd>GDScript</dd></div>
+    <div><dt>Vista</dt><dd>Cenital</dd></div>
+  </dl>
+</section>
+
+<section class="shots" aria-label="Vídeo del gameplay">
+  <video src="media/juegos/chaosbound_gameplay.mp4" autoplay muted loop playsinline controls style="width:100%;border-radius:12px;display:block"></video>
+</section>
+
+<section class="grid-2">
+  <div class="panel">
+    <h2>Cómo se juega</h2>
+    <ul class="list-px">
+      <li><strong>Dos puños:</strong> clic izquierdo y derecho. Alternarlos hace combos, y si mantienes pulsado cargas un golpe mucho más fuerte.</li>
+      <li><strong>Agarres:</strong> coges a un enemigo o una caja, lo golpeas mientras lo sujetas y lo lanzas contra paredes, árboles u otros enemigos.</li>
+      <li><strong>Vuelo:</strong> te mueves muy rápido para perseguir a quien sale disparado, esquivar o embestir.</li>
+      <li><strong>Onda expansiva:</strong> con los dos puños a la vez, un golpe de aire que aparta a todo el grupo cuando te rodean.</li>
+      <li><strong>Oleadas:</strong> enemigos pequeños y rápidos que llegan en grupo y enemigos grandes y resistentes que obligan a usar golpes cargados y el escenario.</li>
+    </ul>
+  </div>
+  <div class="panel">
+    <h2>De dónde sale</h2>
+    <p><strong>Invencible</strong>: la forma en la que los personajes se golpean, salen disparados, atraviesan el escenario y vuelven a la pelea.</p>
+    <p><strong>Brawlhalla</strong>: los golpes que te agarran y te mueven. Quería ese estilo de agarrar, volar y reventar al enemigo contra un objeto.</p>
+    <p>El arte es a propósito muy simple, con círculos para los cuerpos y los puños, para poner todo el esfuerzo en los impactos, las partículas, la destrucción y la sensación de velocidad.</p>
+  </div>
+</section>
+
+<section class="panel">
+  <h2>Cómo lo organicé</h2>
+  <p>Es el proyecto en el que mejor he llevado el trabajo, y donde más he avanzado como desarrollador.</p>
+  <ul class="list-px">
+    <li><strong>Un documento antes de empezar:</strong> la idea, las mecánicas y hasta dónde quería llegar, para no perder el rumbo.</li>
+    <li><strong>Prototipo con formas simples:</strong> probé las mecánicas con cuadrados y círculos antes de dibujar nada, para comprobar primero que pelear era divertido.</li>
+    <li><strong>El diseño, poco a poco:</strong> solo cuando la jugabilidad funcionaba fui añadiendo efectos, partículas, destrucción y aspecto visual.</li>
+    <li><strong>La IA como apoyo, no como autora:</strong> las decisiones y el proyecto eran míos; la usé para resolver dudas y entender cómo hacer las cosas. Así aprendí a llevar un proyecto de principio a fin.</li>
+  </ul>
+</section>
+
+<section class="grid-2">
+  <div class="panel">
+    <h2>Problemas que resolví</h2>
+    <h3>Enemigos pegados al jugador</h3>
+    <p>Los enemigos se quedaban encima del jugador y, por las colisiones a tanta velocidad, recibían daño sin parar. Les añadí un ciclo de ataque con tiempo de espera: se acercan, atacan, se alejan, esperan y vuelven.</p>
+    <h3>Golpes que no entraban de cerca</h3>
+    <p>Con el puño casi dentro del enemigo, a veces la colisión no lo detectaba. Ahora, en el momento exacto del golpe, se crea una zona de impacto temporal alrededor del puño que comprueba quién está dentro, y los golpes son consistentes.</p>
+  </div>
+  <div class="panel">
+    <h2>Qué aprendí</h2>
+    <ul class="list-px">
+      <li>Me puse un alcance mucho más realista que en mis primeros proyectos, con una idea clara: pocos elementos y buenas físicas. Aun así se quedó algo lejos de todo lo que quería.</li>
+      <li>El código está bastante mejor organizado que en mis juegos anteriores y apenas se hizo espagueti.</li>
+      <li>Sigo apoyándome en la IA más de lo que me gustaría. Entiendo el 90 % del código y mi objetivo ahora es entender el 100 %, sobre todo las funciones más complejas.</li>
+    </ul>
+  </div>
+</section>
+<section class="panel">
+  <span class="eyebrow">GDScript · Godot 4</span>
+  <h2>Código destacado</h2>
+  <p class="muted">Tres partes del código que explican cómo se siente el combate. Están recortadas para que se lean rápido.</p>
+
+  <h3>1. Combos alternando puños</h3>
+  <p>Si golpeas con el puño contrario dentro de una ventana de tiempo, el golpe cuenta como combo: pega más fuerte, sale más rápido y la cámara tiembla. Los golpes cargados tiemblan aún más.</p>
+<pre style="overflow-x:auto;background:rgba(0,0,0,0.35);border:1px solid var(--line);border-radius:10px;padding:14px;font-family:var(--font-mono);font-size:13px;line-height:1.5;tab-size:4;margin:12px 0"><code># Si alterno puños dentro de la ventana de tiempo, el golpe es un combo
+es_golpe_combo_actual = false
+var mano_actual = &quot;IZQUIERDA&quot; if use_left else &quot;DERECHA&quot;
+
+if not is_charged and ultimo_puño_lanzado != &quot;&quot; and ultimo_puño_lanzado != mano_actual:
+	if tiempo_desde_ultimo_golpe &lt;= ventana_combo_tiempo:
+		es_golpe_combo_actual = true
+		fuerza_impacto *= multiplicador_fuerza_combo
+		time_out *= 0.8   # el puño sale un poco más rápido
+
+ultimo_puño_lanzado = mano_actual
+tiempo_desde_ultimo_golpe = 0.0
+
+# Sacudida de cámara según la fuerza del golpe
+if is_charged:
+	camara_principal.aplicar_shake(12.0, 0.25)
+elif es_golpe_combo_actual:
+	camara_principal.aplicar_shake(6.0, 0.15)</code></pre>
+  <p class="muted"><strong>Qué aprendí:</strong> que la sensación de un golpe no es solo el daño, sino el tiempo, la fuerza del empuje y la reacción de la cámara.</p>
+
+  <h3>2. Rango de estilo, como en ULTRAKILL</h3>
+  <p>Cada acción suma estilo según su tipo y su fuerza. Repetir siempre la misma acción da cada vez menos, recibir daño te quita una parte, y cuanto más alto es el rango, menos tiempo tienes antes de que la barra empiece a caer. Así la S es un reto constante y no un premio que se queda.</p>
+<pre style="overflow-x:auto;background:rgba(0,0,0,0.35);border:1px solid var(--line);border-radius:10px;padding:14px;font-family:var(--font-mono);font-size:13px;line-height:1.5;tab-size:4;margin:12px 0"><code># Cuanto más alto el rango, menos margen y más rápido cae la barra
+var tiempo_gracia_por_rango := {&quot;D&quot;: 3.0, &quot;C&quot;: 2.5, &quot;B&quot;: 2.0, &quot;A&quot;: 1.4, &quot;S&quot;: 0.8}
+var velocidad_caida_por_rango := {&quot;D&quot;: 30.0, &quot;C&quot;: 35.0, &quot;B&quot;: 42.0, &quot;A&quot;: 55.0, &quot;S&quot;: 75.0}
+
+func registrar_accion(tipo_accion: String, fuerza_empuje: float = 0.0, daño: float = 0.0):
+	tiempo_sin_golpear = 0.0
+	# Anti-spam: repetir la misma acción da cada vez menos estilo
+	if tipo_accion == ultima_accion_realizada and tipo_accion != &quot;RECIBIR_DAÑO&quot;:
+		multiplicador_antispam = move_toward(multiplicador_antispam, 0.4, 0.3)
+	else:
+		multiplicador_antispam = 1.0
+	ultima_accion_realizada = tipo_accion
+	# ...
+	match tipo_accion:
+		&quot;GOLPE_NORMAL&quot;:    estilo_ganado = 4.0 + bonus_estilo_empuje
+		&quot;GOLPE_CARGADO&quot;:   estilo_ganado = 12.0 + bonus_estilo_empuje
+		&quot;UNO_DOS_COMBO&quot;:   estilo_ganado = 22.0 + bonus_estilo_empuje
+		&quot;ESTAMPADO_PARED&quot;: estilo_ganado = 18.0 + bonus_estilo_empuje
+		&quot;RECIBIR_DAÑO&quot;:
+			var porcentaje_perdida = clamp(daño / 20.0, 0.2, 0.8)
+			puntos_estilo_actual *= (1.0 - porcentaje_perdida)</code></pre>
+  <p class="muted"><strong>Qué aprendí:</strong> a usar datos (diccionarios por rango) para equilibrar sin tocar la lógica, y a premiar la variedad en vez del spam.</p>
+
+  <h3>3. Embestida de los enemigos: una máquina de estados</h3>
+  <p>Algunos enemigos embisten en tres fases: normal, cargando (se paran, apuntan al jugador y muestran un aviso) y embistiendo. Después tienen un tiempo de espera antes de poder volver a hacerlo.</p>
+<pre style="overflow-x:auto;background:rgba(0,0,0,0.35);border:1px solid var(--line);border-radius:10px;padding:14px;font-family:var(--font-mono);font-size:13px;line-height:1.5;tab-size:4;margin:12px 0"><code>match estado_boss:
+	EstadoBoss.NORMAL:
+		# Si el jugador está a tiro y no hay cooldown, empieza a cargar
+		if _cooldown_embestida_restante &lt;= 0.0 and global_position.distance_to(jugador.global_position) &lt;= rango_embestida:
+			estado_boss = EstadoBoss.CARGANDO
+			_timer_estado_boss = tiempo_carga_embestida
+			telegrafo_embestida.visible = true   # aviso visual para el jugador
+		return false
+
+	EstadoBoss.CARGANDO:
+		velocity = Vector2.ZERO
+		direccion_embestida = global_position.direction_to(jugador.global_position)
+		telegrafo_embestida.rotation = direccion_embestida.angle()
+		_timer_estado_boss -= delta
+		if _timer_estado_boss &lt;= 0.0:
+			estado_boss = EstadoBoss.EMBISTIENDO
+			_timer_estado_boss = duracion_embestida
+			telegrafo_embestida.visible = false
+		return true
+
+	EstadoBoss.EMBISTIENDO:
+		velocity = direccion_embestida * velocidad_embestida
+		_timer_estado_boss -= delta
+		if _timer_estado_boss &lt;= 0.0:
+			estado_boss = EstadoBoss.NORMAL
+			_cooldown_embestida_restante = cooldown_embestida
+		return true</code></pre>
+  <p class="muted"><strong>Qué aprendí:</strong> a organizar un comportamiento en estados claros y a avisar al jugador antes de un ataque fuerte para que sea justo.</p>
+</section>
+
+</main>
+<footer>
+  <nav class="foot-links" aria-label="Contacto">
+    <a href="mailto:cristo27603@gmail.com">Email</a>
+    <a href="https://kakorallao.itch.io/" target="_blank" rel="noopener">itch.io</a>
+    <a href="https://github.com/torresdiazcristoacoran" target="_blank" rel="noopener">GitHub</a>
+    <a href="media/cv/CV_Cristo_Torres_Diaz.pdf" target="_blank" rel="noopener">CV (PDF)</a>
+  </nav>
+  <span>Hecho en pixel art · Tenerife → Madrid · © 2026 Cristo Acorán Torres Díaz</span>
+</footer>
+<script src="stars.js"></script>
+<script src="ui.js"></script>
+</body>
+</html>

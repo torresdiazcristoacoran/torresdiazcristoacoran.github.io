@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laboratorio · Cristo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@400;500&family=Pixelify+Sans:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="stars" aria-hidden="true"></canvas>
+<header class="hud">
+  <a class="logo" href="index.html">Cristo<span>.</span>dev</a>
+  <nav aria-label="Principal"><a href="index.html" data-n="01">Inicio</a><a href="juegos.html" data-n="02">Juegos</a><a href="laboratorio.html" data-n="03" aria-current="page">Laboratorio</a><a href="devlog.html" data-n="04">Devlog</a><a href="sobre-mi.html" data-n="05">Sobre mí</a><a href="contacto.html" data-n="06">Contacto</a></nav>
+  <button class="sfx" id="sfx-toggle" type="button" aria-pressed="true">♪ SFX ON</button>
+</header>
+<main>
+<section class="page-head">
+  <span class="eyebrow">Experimentos en curso</span>
+  <h1>Laboratorio</h1>
+  <p class="lead">Pruebas de mecánicas: cosas que no llegan a ser un juego, pero en las que resolví un problema concreto. Pulsa una ficha para verla en grande.</p>
+</section>
+
+<section>
+  <div class="lab-filters" id="lab-filters" role="group" aria-label="Filtrar por motor"></div>
+  <div class="lab-grid" id="lab-grid"></div>
+</section>
+
+<dialog class="lab-dialog" id="lab-dialog" aria-labelledby="lab-d-title">
+  <div class="lab-d-inner">
+    <button class="lab-close" type="button" id="lab-close" aria-label="Cerrar">✕</button>
+    <span class="exp" id="lab-d-num"></span>
+    <div class="lab-media" id="lab-d-media"></div>
+    <h2 id="lab-d-title"></h2>
+    <div class="lab-rows">
+      <div class="lab-row"><span class="k">?</span><div><b class="mono">Problema</b><p id="lab-d-prob"></p></div></div>
+      <div class="lab-row"><span class="k ok">✓</span><div><b class="mono">Solución</b><p id="lab-d-sol"></p></div></div>
+    </div>
+    <p class="lab-detail" id="lab-d-det"></p>
+    <div class="lab-d-foot"><ul class="tags" id="lab-d-tags"></ul><span id="lab-d-link"></span></div>
+  </div>
+</dialog>
+</main>
+<footer>
+  <nav class="foot-links" aria-label="Contacto">
+    <a href="mailto:cristo27603@gmail.com">Email</a>
+    <a href="https://kakorallao.itch.io/" target="_blank" rel="noopener">itch.io</a>
+    <a href="https://github.com/torresdiazcristoacoran" target="_blank" rel="noopener">GitHub</a>
+    <a href="media/cv/CV_Cristo_Torres_Diaz.pdf" target="_blank" rel="noopener">CV (PDF)</a>
+  </nav>
+  <span>Hecho en pixel art · Tenerife → Madrid · © 2026 Cristo Acorán Torres Díaz</span>
+</footer>
+<script src="stars.js"></script>
+<script src="data/laboratorio.js"></script>
+<script src="lab.js"></script>
+<script src="ui.js"></script>
+</body>
+</html>

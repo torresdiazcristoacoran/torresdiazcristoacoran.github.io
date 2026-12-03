@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sobre mí</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@400;500&family=Pixelify+Sans:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="stars" aria-hidden="true"></canvas>
+<header class="hud">
+  <a class="logo" href="index.html">Cristo<span>.</span>dev</a>
+  <nav aria-label="Principal"><a href="index.html" data-n="01">Inicio</a><a href="juegos.html" data-n="02">Juegos</a><a href="laboratorio.html" data-n="03">Laboratorio</a><a href="devlog.html" data-n="04">Devlog</a><a href="sobre-mi.html" data-n="05" aria-current="page">Sobre mí</a><a href="contacto.html" data-n="06">Contacto</a></nav>
+  <button class="sfx" id="sfx-toggle" type="button" aria-pressed="true">♪ SFX ON</button>
+</header>
+<main>
+<section class="page-head">
+  <span class="eyebrow">Ficha de personaje</span>
+  <h1>Cristo Acorán</h1>
+  <p class="lead">Soy de Tenerife y ahora vivo en Madrid, donde estudio el máster de diseño y programación de videojuegos en el CEI. Busco prácticas o mi primer trabajo, sobre todo como programador de gameplay.</p>
+  <p>Lo que más me gusta es programar mecánicas y resolver problemas: preguntarme cómo hacer algo y ver cómo va saliendo mientras lo hago. En diseño disfruto con el pixel art y pensando ideas nuevas, y me encanta ver cómo evoluciona un proyecto.</p>
+  <dl class="facts">
+    <div><dt>Origen</dt><dd>Tenerife</dd></div>
+    <div><dt>Base</dt><dd>Madrid</dd></div>
+    <div><dt>Estudios</dt><dd>Máster · CEI</dd></div>
+    <div><dt>Busco</dt><dd>Prácticas o trabajo</dd></div>
+    <div><dt>Idiomas</dt><dd>Español nativo · Inglés B2</dd></div>
+  </dl>
+</section>
+
+<section class="grid-2">
+  <div class="panel">
+    <h2>Habilidades</h2>
+    <dl class="levels">
+      <div><dt>Programación de mecánicas</dt><dd class="lvl main">Main</dd></div>
+      <div><dt>Pixel art</dt><dd class="lvl sec">Secundaria</dd></div>
+      <div><dt>Diseño de juegos</dt><dd class="lvl sec">Secundaria</dd></div>
+      <div><dt>Dibujo 2D</dt><dd class="lvl train">En entrenamiento</dd></div>
+    </dl>
+  </div>
+  <div class="panel">
+    <h2>Inventario</h2>
+    <ul class="inventory">
+      <li>Godot<small>motor principal</small></li>
+      <li>Unity<small>aprendiendo</small></li>
+      <li>Pixelorama<small>pixel art</small></li>
+      <li>Photopea<small>edición</small></li>
+    </ul>
+  </div>
+</section>
+
+<section class="panel">
+  <h2>Lo que me inspira y dónde se nota</h2>
+  <div class="influence">
+    <span><strong>Escuadrón</strong> y <strong>They Are Billions</strong></span>
+    <span class="arrow">→</span>
+    <a href="cielo-roto.html">Cielo Roto</a>
+  </div>
+  <div class="influence">
+    <span><strong>Star Wars</strong></span>
+    <span class="arrow">→</span>
+    <a href="naves-turnos.html">Escuadra de naves</a>
+  </div>
+  <div class="influence">
+    <span><strong>Invencible</strong> y <strong>Brawlhalla</strong></span>
+    <span class="arrow">→</span>
+    <a href="chaosbound.html">Chaosbound</a>
+  </div>
+</section>
+
+<section class="panel">
+  <h2>A lo que juego</h2>
+  <p class="muted">Siempre estoy probando juegos nuevos. Algunos a los que vuelvo:</p>
+  <ul class="game-list">
+    <li>Brawlhalla</li><li>Dead by Daylight</li><li>DayZ</li><li>No Man's Sky</li><li>Rocket League</li><li>They Are Billions</li>
+  </ul>
+</section>
+</main>
+<footer>
+  <nav class="foot-links" aria-label="Contacto">
+    <a href="mailto:cristo27603@gmail.com">Email</a>
+    <a href="https://kakorallao.itch.io/" target="_blank" rel="noopener">itch.io</a>
+    <a href="https://github.com/torresdiazcristoacoran" target="_blank" rel="noopener">GitHub</a>
+    <a href="media/cv/CV_Cristo_Torres_Diaz.pdf" target="_blank" rel="noopener">CV (PDF)</a>
+  </nav>
+  <span>Hecho en pixel art · Tenerife → Madrid · © 2026 Cristo Acorán Torres Díaz</span>
+</footer>
+<script src="stars.js"></script>
+<script src="ui.js"></script>
+</body>
+</html>
