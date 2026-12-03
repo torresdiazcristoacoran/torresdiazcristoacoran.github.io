@@ -28,6 +28,7 @@
     <div><dt>Lenguaje</dt><dd>GDScript</dd></div>
     <div><dt>Vista</dt><dd>Cenital</dd></div>
   </dl>
+  <p><a class="btn" href="https://github.com/torresdiazcristoacoran/chaosbound" target="_blank" rel="noopener">Ver el código en GitHub</a></p>
 </section>
 
 <section class="shots" aria-label="Vídeo del gameplay">
@@ -163,6 +164,10 @@ func registrar_accion(tipo_accion: String, fuerza_empuje: float = 0.0, daño: fl
 			_cooldown_embestida_restante = cooldown_embestida
 		return true</code></pre>
   <p class="muted"><strong>Qué aprendí:</strong> a organizar un comportamiento en estados claros y a avisar al jugador antes de un ataque fuerte para que sea justo.</p>
+
+  <h3>Lo que sigo mejorando</h3>
+  <p>No todo el código está así de ordenado. Los scripts del jugador y del enemigo siguen siendo muy largos (unas 1.500 líneas cada uno): el juego creció sobre un enemigo de prueba y fui añadiendo mecánicas con condiciones dentro del mismo script. Funciona, pero sé que no escala.</p>
+  <p>Mi plan es dividirlos: una máquina de estados completa para cada enemigo (como la de la embestida), componentes separados para la vida, los efectos y el movimiento, y un script por tipo de enemigo en lugar de un solo script con condiciones. Es algo en lo que sigo trabajando.</p>
 </section>
 
 </main>
