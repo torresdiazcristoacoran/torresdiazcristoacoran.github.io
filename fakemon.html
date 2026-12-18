@@ -37,7 +37,7 @@
   <h1>Fakemon <span class="muted" style="font-size:.5em">(nombre provisional)</span></h1>
   <p class="lead">Una demo de combate entre criaturas inventadas. Preparas tu equipo y miras cómo pelean solas: se mueven, esquivan de verdad y encadenan combos. Lo que quiero demostrar es una IA de combate que parezca una persona.</p>
   <dl class="facts">
-    <div><dt>Estado</dt><dd>En desarrollo · prototipo</dd></div>
+    <div><dt>Estado</dt><dd>Prototipo gris (fase 2 de 9)</dd></div>
     <div><dt>Motor</dt><dd>Unity 6 · C#</dd></div>
     <div><dt>Arte</dt><dd>Pixel art · Pixelorama</dd></div>
     <div><dt>Vista</dt><dd>Cenital 3/4</dd></div>
@@ -70,10 +70,25 @@
   <span class="eyebrow">Programación</span>
   <h2>La IA del prototipo: una máquina de estados</h2>
   <p>La diseñé primero en papel y luego la pasé a digital. Anticipación, golpe y recarga van en estados separados para saber exactamente dónde cortar si una criatura queda aturdida a mitad de un ataque.</p>
-  <div class="fsm" aria-label="Estados: Inicio, Acercarse, Anticipación, Golpe, Recarga, Colocarse, KO">
-    <span>Inicio</span><i>→</i><span>Acercarse</span><i>→</i><span>Anticipación</span><i>→</i><span>Golpe</span><i>→</i><span>Recarga</span><i>→</i><span>Colocarse</span><i>·</i><span>KO</span>
+  <div class="fsm" aria-label="Estados: Acercarse, Anticipación, Golpe, Recuperación, Colocarse">
+    <span>Acercarse</span><i>→</i><span>Anticipación</span><i>→</i><span>Golpe</span><i>→</i><span>Recuperación</span><i>→</i><span>Colocarse</span><i>↺</i>
   </div>
-  <p class="muted">Cada habilidad tiene su propio temporizador de recarga. Mientras espera, la criatura se coloca a la distancia de la habilidad que antes vaya a estar lista. En la siguiente fase, esta IA pasa a puntuar cada acción según la situación (utility AI), con algo de azar y tiempo de reacción.</p>
+  <p class="muted">Cada ataque tiene su propio temporizador de recarga, y después de cualquier ataque hay una pausa común. Mientras espera, la criatura se coloca a la distancia del ataque que antes vaya a estar listo. En la siguiente fase, esta IA pasa a puntuar cada acción según la situación (utility AI), con algo de azar y tiempo de reacción.</p>
+</section>
+
+<section class="panel">
+  <span class="eyebrow">Prototipo gris · diciembre de 2026</span>
+  <h2>Lo que ya funciona</h2>
+  <p>Todavía son dos cuadrados de colores sin arte, pero ya pelean solos de principio a fin y la pelea tiene un ganador. Y ya es divertido de ver.</p>
+  <ul class="list-px">
+    <li><strong>Dos ataques por criatura:</strong> un golpe cuerpo a cuerpo y un disparo, cada uno con su alcance, su recarga y su empuje.</li>
+    <li><strong>Un ritmo de pelea:</strong> dispara, se acerca, golpea, se aleja mientras recarga y vuelve a empezar.</li>
+    <li><strong>Movimiento que no parece de máquina:</strong> se acerca unas veces en curva y otras recto, rodea al rival cambiando de sentido al azar y cada criatura se queda en su lado, como dos boxeadores.</li>
+    <li><strong>Evita las paredes:</strong> mira con un rayo si va a chocar y cambia de dirección; si la acorralan, rodea al rival para escapar.</li>
+    <li><strong>Sin efecto espejo:</strong> las recargas llevan un poco de azar, así que dos criaturas iguales no hacen lo mismo a la vez.</li>
+    <li><strong>Un detalle que salió solo:</strong> si dos disparos se cruzan, chocan y desaparecen. No estaba planeado y se quedó.</li>
+  </ul>
+  <p class="muted">Lo siguiente: el estado de KO y un vídeo del prototipo para compararlo con la fase de sensación de golpe.</p>
 </section>
 
 <section class="panel">
@@ -81,12 +96,12 @@
   <h2>Poco contenido, bien hecho</h2>
   <p>4 tipos, 6 criaturas y 12 habilidades. Cada criatura reparte 25 puntos entre Vida, Daño, Defensa, Velocidad y Cadencia. Los combos no se programan a mano: salen de una regla de tiempos (una habilidad cabe si su anticipación termina antes de que acabe el aturdimiento del rival).</p>
   <div class="types">
-    <div class="type t-neon"><b>Neón</b>Rápido, cortes de cerca. Gana a Humo.</div>
+    <div class="type t-neon"><b>Luz</b>Rápido, cortes de cerca. Gana a Humo.</div>
     <div class="type t-humo"><b>Humo</b>A distancia y ceguera. Gana a Tóxico.</div>
-    <div class="type t-toxico"><b>Tóxico</b>Lento, veneno y zonas. Gana a Neón.</div>
+    <div class="type t-toxico"><b>Tóxico</b>Lento, veneno y zonas. Gana a Luz.</div>
     <div class="type t-regular"><b>Regular</b>Equilibrado, golpes para combos. Neutro.</div>
   </div>
-  <p class="muted" style="margin-top:12px">Las criaturas son animales de ciudad fusionados con lo que dejan los humanos: neón, barriles, chatarra. Los bocetos en papel son míos.</p>
+  <p class="muted" style="margin-top:12px">Cada tipo es una forma de contaminación que dejan los humanos: la luz artificial de la ciudad, el humo, los vertidos químicos. Las criaturas son animales que se transforman al alimentarse de ella. Pelean en un foso hundido en el suelo de un bar, con sus entrenadores mirando desde arriba. Los bocetos en papel son míos.</p>
 </section>
 
 <section class="panel">
@@ -96,7 +111,7 @@
   <ul class="phases">
     <li><span class="ok">HECHO</span>Concepto: qué es la demo y qué no.</li>
     <li><span class="ok">HECHO</span>Proyecto en Unity, repositorio en GitHub y build web de prueba.</li>
-    <li><span class="now">AHORA</span>Prototipo gris: ring, cámara y una criatura que va sola hacia el rival ya funcionan.</li>
+    <li><span class="now">AHORA</span>Prototipo gris: dos formas grises que pelean solas, con dos ataques, recargas y movimiento propio. Falta el KO como estado y el vídeo.</li>
     <li><span class="todo">LUEGO</span>Sistemas del combate: tipos, esquivas, IA por puntuaciones y equipos de 4.</li>
     <li><span class="todo">LUEGO</span>Sensación de golpe, corte vertical con arte final y publicación en itch.io.</li>
   </ul>
